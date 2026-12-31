@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yürümeyen Merdiven</title>
+    <meta name="description" content="İstanbul metrosunda şu an yürümeyen yürüyen merdivenler." />
+    <meta property="og:title" content="Yürümeyen Merdiven" />
+    <meta property="og:description" content="İstanbul metrosunda şu an yürümeyen yürüyen merdivenler." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffd21f" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <h1 id="headline">Yürümeyen merdivenler sayılıyor…</h1>
+        <p id="total"></p>
+        <p id="status" role="status"></p>
+      </div>
+      <div id="escalator"></div>
+      <p id="caption" class="wrap"></p>
+    </header>
+
+    <main>
+      <section class="wrap" aria-labelledby="search-title">
+        <h2 id="search-title">Senin durağında durum ne?</h2>
+        <label for="search">Metro durağı</label>
+        <input id="search" type="search" autocomplete="off" placeholder="Örneğin Üsküdar" />
+        <ul id="results" aria-live="polite"></ul>
+      </section>
+
+      <section class="wrap" aria-labelledby="list-title">
+        <h2 id="list-title">En uzun süredir duranlardan bugüne</h2>
+        <ul id="list"></ul>
+      </section>
+
+      <section class="wrap" aria-labelledby="notes-title">
+        <h2 id="notes-title">Bu kayıtlar ne diyor?</h2>
+        <dl>
+          <dt>Arıza</dt>
+          <dd>Merdiven bozulmuş.</dd>
+          <dt>Revizyon</dt>
+          <dd>Bakımda. Planlı bir duruş.</dd>
+          <dt>Çalıştırılmıyor</dt>
+          <dd>Merdiven kapalı tutuluyor. Kayıt nedenini söylemiyor.</dd>
+        </dl>
+        <p>
+          Eski kayıtların çoğunda tarih 1 Ocak. Gün kesin olmayabileceği için bunlarda yalnızca yılı yazıyoruz.
+        </p>
+        <button id="share" type="button">Bağlantıyı kopyala</button>
+      </section>
+    </main>
+
+    <footer>
+      <p class="wrap">
+        Veri:
+        <a href="https://data.ibb.gov.tr/dataset/metro-istanbul-arizali-ekipmanlarin-detay-bilgi-listesi">İBB Açık Veri Portalı, Metro İstanbul Arızalı Ekipmanlar</a>,
+        <a href="https://data.ibb.gov.tr/license">İBB Açık Veri Lisansı</a>. Metro İstanbul veya İBB ile bağlantısı yoktur.
+        Yola çıkmadan önce <a href="https://www.metro.istanbul">metro.istanbul</a> duyurularına bak.
+      </p>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
